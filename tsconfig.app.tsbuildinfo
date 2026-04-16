@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/gas.ts","./src/main.tsx","./src/components/opcodelist.tsx","./src/components/opcodepanel.tsx","./src/data/constants.ts","./src/data/opcodes.ts"],"version":"5.9.3"}
